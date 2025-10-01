@@ -34,13 +34,13 @@ const userSchema = new mongoose.Schema(
     country: {
       type: String,
     },
-    phone: {
-      type: String,
-      unique: [true, "Phone number must be unique"],
-      trim: true,
-      minlength: [11, "Phone number must be at least 11 characters long"],
+    // phone: {
+    //   type: String,
+    //   unique: [true, "Phone number must be unique"],
+    //   trim: true,
+    //   minlength: [11, "Phone number must be at least 11 characters long"],
     
-    },
+    // },
     role: {
       type: String,
       enum: ["user", "admin"],
